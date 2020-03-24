@@ -1,5 +1,6 @@
 # ToDo
 - 購入した『Webプログラミング実践入門』(ISBN:978-4-8399-7086-4)を読む  
+- [Mesa](https://github.com/projectmesa/mesa)を動かしてみて、利用できないか検討する  
 - Ansible について調べて必要そうなら学ぶ  
 - IaaS サービスを選定する  
 - 要件定義を行う  
